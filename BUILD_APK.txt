@@ -1,0 +1,9 @@
+КРАТКО:
+1. Создай новый репозиторий на https://github.com/new
+2. Загрузи всё содержимое этого проекта в корень репозитория (включая .github).
+3. Открой Actions → Build WATCH TYCOON APK → Run workflow.
+4. Дождись зелёной галочки.
+5. Внизу страницы запуска скачай Artifact WATCH-TYCOON-APK.
+6. Распакуй артефакт: внутри будет app-debug.apk.
+
+Подробно: README_RU.md
